@@ -1,1 +1,1 @@
-More information is to come soon!
+More information is to follow soon!
