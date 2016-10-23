@@ -17,7 +17,7 @@ Based on the degree of sexualization, the researcher then estimates the sex of t
 
 The documentation is a complicated and still open issue. It may refer to publications or other documents emanating from an investigation. On the other hand, documentation may refer to the way in which RDFBones keeps track of all ontology changes, i.e. which instances were created by whom and when. At the moment, there is no definite conception of how and what kind of documentation is realised in RDFBones and therefore the documentation phase remains an open issue in FrSexEst as well.
 
-## Clarifying the notion of “Investigation”, “Study design” and “Study design execution”
+## Clarifying the notion of “investigation”, “study design” and “study design execution”
 In the context of FrSexEst, the execution of a study design consists of the selection of one human skull or parts of one human skull (=specimen collection) and the evaluation of all traits (=assays) available on this skull or these parts of the skull.
 
 A single FrSexEst investigation comprises several study design executions carried out on several human skulls. The study design which is executed (“StudyDesign.FrSexEst”) remains the same across all execution steps and is therefore defined as an instance and not a subclass of ‘Study design’.
