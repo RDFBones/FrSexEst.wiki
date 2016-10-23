@@ -1,4 +1,3 @@
-# General structure of FrSexEst
 In the context of RDF-Bones, the sex estimation of human skulls is regarded as an investigation, i.e. a research process carried out to obtain a clearly defined output. Therefore, “Investigation.FrSexEst” is a subclass of ‘Investigation’. For each investigation carried out, a new instance of “Investigation.FrSexEst” is generated.
 
 ## Parts of an investigation
