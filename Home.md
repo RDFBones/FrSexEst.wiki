@@ -42,7 +42,7 @@ This wiki should satisfy two objectives at once. On the one hand, the wiki conta
 * [Investigation planning](https://github.com/RDFBones/FrSexEst/wiki/Planning)
 * [Study design execution](https://github.com/RDFBones/FrSexEst/wiki/Study-design-execution)
 * [Drawing a conclusion](https://github.com/RDFBones/FrSexEst/wiki/Drawing-a-conclusion)
-* [General tips for extension writing]()
+* [General tips for extension writing](https://github.com/RDFBones/FrSexEst/wiki/General-tips-for-extension-writing)
 
 For a first impression, it is recommended to read them in the order ahead. Some of these pages relate to other pages which further explicate some points. The last page addresses programmers exclusively and can be skipped.
 
