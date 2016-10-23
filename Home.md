@@ -32,7 +32,9 @@ The Freiburg method of sex estimation can be applied to estimate the sex of any 
 
 ## References:
 Acsádi, György, and Janos Nemeskéri. "History of human life span and mortality." Budapest: Acad. Kaido (1970).
+
 Ferembach, Denise, Ilse Schwidetzky, and Milan Stloukal. "Empfehlungen für die Alters- und Geschlechtsdiagnose am Skelett.(Recommandations pour le diagnostic de l'âge et du sexe sur les squelettes)." Homo Göttingen 30.2 (1979): 1-32.
+
 Kästner, M., Ortolf, S., Rüdell, A., Möller, D., & Wittwer-Backofen, U. (2011). The Alexander Ecker Collection in Freiburg. Documenta Archaeobiologiae, 8, 275-284.
 
 ## Wiki index
