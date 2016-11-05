@@ -1,4 +1,3 @@
-# Specimen collection process
 Specimen collection is a sub-process of study design execution carried out to procure material that is suitable for a specific type of investigation. Basically, the specimen collection process consists of two parts:
 
 1. Available material is automatically screened by the software according to skeletal material requirements
