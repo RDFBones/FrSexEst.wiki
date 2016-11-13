@@ -12,7 +12,8 @@ If     -1.5 < DoS =< -0.5     then sex is regarded as feminine
 
 If     -2 =< DoS =< -1.5     then sex is regarded as hyperfeminine
 
-In this way, the estimation of the sex of an individual (skull) could be easily computed and carried out automatically by a software, once the DegreeOfSexualization is given. This way does not require any kind of expert knowledge. Therefore, this way of sex estimation is rather a data transformation then a conclusion, but it is objective and comprehensible. 
+In this way, the estimation of the sex of an individual (skull) could be easily computed and carried out automatically by a software, once the DegreeOfSexualization is given. This way does not require any kind of expert knowledge. Therefore, this way of sex estimation is rather a data transformation then a conclusion, but it is objective and comprehensible.
+
 On the other hand, one could regard the DegreeOfSexualization as a useful indication. Together with the expertise of an experienced anthropologist and maybe further information on the sexual dimorphism of a given population and the state of preservation, the researcher may draw a conclusion. This conclusion – as an amalgamation of different kinds of information and experience – is therefore less objective and comprehensible but may be more reliable.
 
 The first way was used in the sex estimation of skulls from the Alexander-Ecker-Collection, but I prefer to leave the decision between “rigorously calculating” and “expert judgment” open to the user. It is best to specify which way to use before the investigation is carried out on the material, i.e. specify it in the plan. For the second way, leaving a comment that explains why and on which basis the researcher made his decision is recommended.
