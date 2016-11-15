@@ -4,22 +4,36 @@ The morphological traits evaluated in a sex estimation investigation are regarde
 In this case, the evaluant is a specimen under investigation.
 The assays of the FrSexEst-extension with their respective weights (cf. data transformation) are as follows:
 
-Cranium:
-* Glabella (3)
-* Mastoid process (3)
-* Nuchal planum (3)
-* Zygomatic process (3)
-* Supercillary arch (2)
-* Frontal and parietal eminences (2)
-* External occipital protuberance (2)
-* Zygomatics (2)
-* Supramastoid crest (2)
-* Supraorbital margin (1)
+### Cranium:
 
-Mandible:
-* Mandible as a whole (3)
-* Mental protuberance (2)
-* Mylohyoid line (1)
-* Gonial angle (1)
+• Glabella (3)
+
+• Mastoid process (3)
+
+• Nuchal planum (3)
+
+• Zygomatic process (3)
+
+• Superciliary arch (2)
+
+• Frontal and parietal eminences (2)
+
+• Zygomatics (2)
+
+• Supramastoid crest (2)
+
+• External occipital protuberance (2)
+
+• Orbital aperture (1)
+
+### Mandible:
+
+• Mandible as a whole (3)
+
+• Mental protuberance (2)
+
+• Gonial angle (2)
+
+• Mylohyoid line (1)
 
 A detailled description of the individual traits based on White & Folkens 2005 can be found in the comments section of each trait. The comment section of each assay's "assay specification" (cf. study design) delivers further information on how the assays should be scored during the study design execution.
