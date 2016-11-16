@@ -1,8 +1,8 @@
-During the execution of the study design, which has been further concretized as a plan, the material for an investigation is selected, data about the selected material are collected and afterwards transformed data may be transformed. The study design provides the framework for all these actions by formulating objectives and specifications that each step has to satisfy. The three steps of a study design execution are described in the following.
+During the execution of the study design, which has been further concretized as a plan before, the material for an investigation is selected, data about the selected material are collected and afterwards data may be transformed. The study design provides the framework for all these actions by formulating objectives and specifications that each step has to satisfy. The three steps of a study design execution are described in the following.
 
 ## 1. Definition of the sample
 
-The selection of suitable material for FrSexEst is referred to as specimen collection process. For a detailed description, please read the Wiki page about [specimen collection process](https://github.com/RDFBones/FrSexEst/wiki/Specimen-collection-process). Thus, the sample of FrSexEst consists of several specimen. 
+The selection of suitable material for FrSexEst is referred to as specimen collection process. For a detailed description, please read the Wiki page about [specimen collection process](https://github.com/RDFBones/FrSexEst/wiki/Specimen-collection-process). Thus, the sample of an _Investigation.FrSexEst_ consists of several specimens. 
 
 ## 2. Data collection 
 
