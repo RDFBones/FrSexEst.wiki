@@ -3,7 +3,7 @@ The study design is a bundle of information that is relevant for an investigatio
 During investigation planning, the study design may be further concretized as a plan which is then realized in the study design execution (see [planning](https://github.com/RDFBones/FrSexEst/wiki/Planning)). 
 
 ## ‘Protocol’
-In the FrSexEst software (not the ontology), a csv-file of the data entry form used for the sex estimation of skulls from the Alexander Ecker collection in Freiburg is attached to the instance “AlexanderEckerCollectionDataEntryForm” and is furthermore available on the GitHub page of FrSexEst. The user may download it, use it during the work on the material (printed or on the PC) and add the data afterwards. Of course, the data collection can be carried out using this extension directly.
+In the FrSexEst software (not the ontology), a csv-file of the data entry form used for the sex estimation of skulls from the Alexander Ecker collection in Freiburg is attached to the instance _'AlexanderEckerCollectionDataEntryForm'_ and is furthermore available on the GitHub page of FrSexEst. The user may download it, use it during the work on the material (printed or on the PC) and add the data afterwards. Of course, the data collection can be carried out using this extension directly.
 
 Unfortunately, this data entry form is not a protocol according to the OBI ontology that defines a protocol as follows:
 >“A plan specification which has sufficient level of detail and quantitative information to communicate it between investigation agents, so that different investigation agents will reliably be able to independently reproduce the process.”
@@ -12,9 +12,9 @@ An osteological data entry form typically lacks the sufficient level of detail n
 
 
 ## ‘Investigation assay specification’
-In the OBI ontology, assays are understood as the smallest units of scientific analysis. Thus, cranial and mandibular traits which are evaluated during a sex estimations are good examples of assays. In fact, assays are part of the study design execution and not part of the study design. The study design just contains several instances of the class “Investigation assay specification’. These assay specifications provide detailed descriptions of how the assays are to be carried out to collect data. For each assay (Glabella, Gonial angle etc.), there exists an instance of ‘Investigation assay specification’ that contains this information in its description, for example AssaySpecification.Glabella.
+In the OBI ontology, assays are understood as the smallest units of scientific analysis. Thus, cranial and mandibular traits which are evaluated during a sex estimations are good examples of assays. In fact, assays are part of the study design execution and not part of the study design. The study design just contains several instances of the class _'Investigation assay specification’_. These assay specifications provide detailed descriptions of how the assays are to be carried out to collect data. For each assay (Glabella, Gonial angle etc.), there exists an instance of _‘Investigation assay specification’_ that contains this information in its description, for example _AssaySpecification.Glabella_.
  
-Each assay specification instance is related to the corresponding subclass of assay via the object property ‘is about’. For example: Assay.Specification.Glabella ‘is about’ only Assay.Glabella. Relating instances to classes it tricky, see [general tips for extension writing](https://github.com/RDFBones/FrSexEst/wiki/General-tips-for-extension-writing).
+Each assay specification instance is related to the corresponding subclass of assay via the object property _‘is about’_. For example: _Assay.Specification.Glabella ‘is about’ only Assay.Glabella_. Relating instances to classes is tricky, see [general tips for extension writing](https://github.com/RDFBones/FrSexEst/wiki/General-tips-for-extension-writing).
 
 
 ## ‘Specimen collection objective’
