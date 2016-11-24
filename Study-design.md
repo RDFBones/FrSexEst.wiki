@@ -1,6 +1,6 @@
 The study design is a bundle of information that is relevant for an investigation of a specific type. It provides answers to the following questions.  What material is suitable for this type of investigation?  Which assays are carried out? What kinds of data are collected?  How are the collected data transformed? Therefore, a detailed study design lies at the heart of every extension. Each study design has several parts. The relevant parts of FrSexEst’s study design are thoroughly explained below.
 
-[[/Graphs/StudyDesign]]
+[[/Graphs/StudyDesign.JPG]]
 
 During investigation planning, the study design may be further concretized as a plan which is then realized in the study design execution (see [planning](https://github.com/RDFBones/FrSexEst/wiki/Planning)). 
 
