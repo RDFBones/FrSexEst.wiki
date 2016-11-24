@@ -6,7 +6,7 @@ The selection of suitable material for FrSexEst is referred to as specimen colle
 
 ## 2. Data collection 
 
-[[/Graphs/StudyDesExe.JPG]]
+[[/Graphs/StudDesExe.JPG]]
 
 The assays are performed on the output of the specimen collection process, i.e. on instances of _Specimen.FrSexEst_. The Glabella assay takes only Glabella specimen as input to ensure that data are always collected on suitable material. Assays are the smallest units of scientific research (according to the OBI ontology), thus, the individual cranial and mandibular traits used for sex estimation are regarded as assays. The assay specifications, which are part of the study design, contain further information on how data should be collected from the specimen. 
 
