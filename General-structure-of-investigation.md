@@ -24,4 +24,4 @@ In the context of FrSexEst, the [study design execution](https://github.com/RDFB
 
 A single FrSexEst investigation comprises several study design executions carried out on several human skulls. The study design which is executed (_StudyDesign.FrSexEst_) remains the same across all execution steps and is therefore defined as an instance and not a subclass of _‘Study design’_.
 
-Thus, for each instance of _Investigation.FrSexEst_ several instances of _StudyDesignExecution.FrSexEst_ are to be generated, unless the investigation is carried out on one single human skull. In other words, each investigation comprises one study design execution for each skull and not one study design execution on several skulls.
+Thus, for each instance of _Investigation.FrSexEst_ several instances of _StudyDesignExecution.FrSexEst_ are to be generated, unless the investigation is carried out on a single human skull. In other words, each investigation comprises one study design execution for each skull and not one study design execution on several skulls.
