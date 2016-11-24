@@ -20,4 +20,4 @@ The first way was used in the sex estimation of skulls from the Alexander-Ecker-
 
 The classes and instances that are relevant for drawing a conclusion in FrSexEst are compatible with both ways. Only the reference to a _DegreeOfSexualization_ is compulsory and it is impossible to conclude that an individual (skull) has two different sexes (both due to cardinality restrictions).
 
-Graph
+[[/Graphs/Conclusion.JPG]]
