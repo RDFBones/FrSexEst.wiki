@@ -1,7 +1,9 @@
 In the context of RDFBones, the sex estimation of human skulls is regarded as an investigation, i.e. a research process carried out to obtain a clearly defined output. Therefore, _Investigation.FrSexEst_ is a subclass of _‘Investigation’_. For each investigation carried out, a new instance of _Investigation.FrSexEst_ is generated.
 
+[[/Graphs/GeneralStructure.JPG]]
+
 ## Parts of an investigation
-In general, each FrSexEst investigation has four sub-processes (Graph 1):
+In general, each FrSexEst investigation has four sub-processes:
 * [Planning.FrSexEst](https://github.com/RDFBones/FrSexEst/wiki/Planning)
 * [StudyDesignExecution.FrSexEst](https://github.com/RDFBones/FrSexEst/wiki/Study-design-execution)
 * [EstimatingSexBasedOnDegreeOfSexualization (i.e. drawing a conclusion)](https://github.com/RDFBones/FrSexEst/wiki/Drawing-a-conclusion)
