@@ -1,4 +1,6 @@
-The planning phase (not to be confused with the subclass _Planning.FrSexEst_) is a sub-process of _Investigation.FrSexEst_ and investigations in general and comprises all preparations that are necessarily undertaken before the work on the material can begin (Graph 2).
+The planning phase (not to be confused with the subclass _Planning.FrSexEst_) is a sub-process of _Investigation.FrSexEst_ and investigations in general and comprises all preparations that are necessarily undertaken before the work on the material can begin.
+
+[[/Graphs/Planning.JPG]]
 
 Usually, the planning of an investigation begins with the formulation of a testable hypothesis. This is not the case for FrSexEst since this type of investigation is carried out just to obtain the estimated sex of human skulls and not to test a specific hypothesis. Of course, there are testable hypotheses related to sex estimation in general. For example, if the sex of an individual can objectively, reliably or validly be estimated by the methods used. But testing these hypotheses is different from a regular sex estimation which is a mere practical task.
 
