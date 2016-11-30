@@ -1,4 +1,4 @@
-In the following, some problems that arouse while writing these extensions utilizing the Protégé RDF editor (version 5.1.0) are described.
+In the following, some problems that arouse while writing this extension utilizing the Protégé RDF editor (version 5.1.0) are described.
 
 ### All instances need labels
 At the moment, the graphical user interface of the RDFBones software (not the ontology RDFBones-O) is based on Vitro. New instances can be created on a Vitro web page directly. If you create a new instance in this way, Vitro will add the name that you gave the new instance as a label to that instace. Therefore, all instances that you create via Vitro are labelled. Unfortunately, if you load an RDF ontolgy into Vitro, Vitro displays just labelled instances. Thus, you have to label each instance you create if you want it to be displayed in Vitro!
