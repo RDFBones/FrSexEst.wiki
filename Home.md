@@ -5,7 +5,7 @@ This is an extension for the sex estimation of adults utilising cranial and mand
 > A planned process with the objective to produce information about the material entity that is the evaluant, by physically examining it or its proxies.
 
 In this case, the evaluant is a specimen under investigation.
-The assays of the FrSexEst-extension with their respective weights (cf. data transformation) are as follows:
+The assays of the FrSexEst-extension with their respective weights in the calculation of the degree of sexualization are as follows:
 
 
 ###Cranium:
