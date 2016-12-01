@@ -18,6 +18,6 @@ On the other hand, one could regard the _DegreeOfSexualization_ as a useful indi
 
 The first way was used in the sex estimation of skulls from the Alexander-Ecker-Collection, but I prefer to leave the decision between “rigorously calculating” and “expert judgment” open to the user. It is best to specify which way to use before the investigation is carried out on the material, i.e. specify it in the plan (cf. [investigation planning](https://github.com/RDFBones/FrSexEst/wiki/Planning)). For the second way, leaving a comment that explains why and on which basis the researcher made his decision is recommended.
 
-The classes and instances that are relevant for drawing a conclusion in FrSexEst are compatible with both ways. Only the reference to a _DegreeOfSexualization_ is compulsory and it is impossible to conclude that an individual (skull) has two different sexes (both due to cardinality restrictions).
-
 [[/Graphs/Conclusion.JPG]]
+
+The classes and instances that are relevant for drawing a conclusion in FrSexEst are compatible with both ways. Only the reference to a _DegreeOfSexualization_ is compulsory and it is impossible to conclude that an individual (skull) has two different sexes (both due to cardinality restrictions).
