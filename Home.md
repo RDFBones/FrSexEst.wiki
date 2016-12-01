@@ -66,4 +66,5 @@ This wiki should satisfy two objectives at once. On the one hand, the wiki conta
 * [General tips for extension writing](https://github.com/RDFBones/FrSexEst/wiki/General-tips-for-extension-writing)
 
 For a first impression, it is recommended to read them in the order ahead. Some of these pages relate to other pages which further explicate some points. The last page addresses programmers exclusively and can be skipped.
+The network graphs in this wiki follow the [key to symbols in network graphs](https://github.com/RDFBones/RDFBones-O/wiki/Network-graph-legend) defined in the RDFBOnes-O wiki.
 
