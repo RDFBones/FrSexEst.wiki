@@ -3,6 +3,7 @@
 ## Anthropological background
 This is an extension for the sex estimation of adults utilising cranial and mandibular traits. The Freiburg method of sex estimation (abbr. FrSexEst) is a morphological method based on the scoring system developed by Acsádi & Nemeskéri 1970 and adjusted by Ferembach et al. 1979. The morphological traits evaluated in a sex estimation investigation are regarded as "assays" according to the definition of the OBI-ontology [class (obo:OBI_0000070)]:
 > A planned process with the objective to produce information about the material entity that is the evaluant, by physically examining it or its proxies.
+
 In this case, the evaluant is a specimen under investigation.
 The assays of the FrSexEst-extension with their respective weights (cf. data transformation) are as follows:
 
