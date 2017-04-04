@@ -8,7 +8,7 @@ In this case, the evaluant is a specimen under investigation.
 The assays of the FrSexEst-extension with their respective weights in the calculation of the degree of sexualization are as follows:
 
 
-###Cranium:
+### Cranium:
 
 •	Glabella (3)
 
@@ -31,7 +31,7 @@ The assays of the FrSexEst-extension with their respective weights in the calcul
 •	Orbital aperture (1)
 
 
-###Mandible:
+### Mandible:
 
 •	Mandible as a whole (3)
 
