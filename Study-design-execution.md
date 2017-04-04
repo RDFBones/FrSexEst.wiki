@@ -2,11 +2,7 @@ During the execution of the study design, which has been further concretized as 
 
 * [Specimen collection](https://github.com/RDFBones/FrSexEst/wiki/Specimen-collection)
 * [Data collection](https://github.com/RDFBones/FrSexEst/wiki/Data-collection)
-* [Data transformation](https://github.com/RDFBones/FrSexEst/wiki/Data-transformation)
-
-## 1. Definition of the sample
-
-The selection of suitable material for FrSexEst is referred to as specimen collection process. For a detailed description, please read the Wiki page about [specimen collection process](https://github.com/RDFBones/FrSexEst/wiki/Specimen-collection-process). Thus, the sample of an _Investigation.FrSexEst_ consists of several specimens. 
+* [Data transformation](https://github.com/RDFBones/FrSexEst/wiki/Data-transformation) 
 
 ## 2. Data collection 
 
