@@ -7,3 +7,4 @@
      - [Data collection](https://github.com/RDFBones/FrSexEst/wiki/Data-collection)
      - [Data transformation](https://github.com/RDFBones/FrSexEst/wiki/Data-transformation)
 * [Conclusion](https://github.com/RDFBones/FrSexEst/wiki/Drawing-a-conclusion)
+* [General tips for extension writing](https://github.com/RDFBones/FrSexEst/wiki/General-tips-for-extension-writing)
