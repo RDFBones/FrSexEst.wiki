@@ -1,5 +1,5 @@
 * [Home](https://github.com/RDFBones/FrSexEst/wiki)
-* [General structure of FrSexEst](https://github.com/RDFBones/FrSexEst/wiki/General-structure-of-FrSexEst)
+* [General structure of FrSexEst](https://github.com/RDFBones/FrSexEst/wiki/General-structure-of-Investigation)
 * [Investigation planning](https://github.com/RDFBones/FrSexEst/wiki/Investigation-planning)
      - [Study design](https://github.com/RDFBones/FrSexEst/wiki/Study-design)
 * [Study design execution](https://github.com/RDFBones/FrSexEst/wiki/Study-design-execution)
