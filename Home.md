@@ -61,7 +61,11 @@ This wiki should satisfy two objectives at once. On the one hand, the wiki conta
 
 * [General structure of FrSexEst](https://github.com/RDFBones/FrSexEst/wiki/General-structure-of-investigation)
 * [Investigation planning](https://github.com/RDFBones/FrSexEst/wiki/Planning)
+     - [Study design](https://github.com/RDFBones/FrSexEst/wiki/Study-design)
 * [Study design execution](https://github.com/RDFBones/FrSexEst/wiki/Study-design-execution)
+     - [Specimen collection](https://github.com/RDFBones/FrSexEst/wiki/Specimen-collection-process)
+     - [Data collection]()
+     - [Data transformation]()
 * [Drawing a conclusion](https://github.com/RDFBones/FrSexEst/wiki/Drawing-a-conclusion)
 * [General tips for extension writing](https://github.com/RDFBones/FrSexEst/wiki/General-tips-for-extension-writing)
 
