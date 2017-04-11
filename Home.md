@@ -51,7 +51,7 @@ Ferembach, Denise, Ilse Schwidetzky, and Milan Stloukal. "Empfehlungen für die 
 Kästner, M., Ortolf, S., Rüdell, A., Möller, D., & Wittwer-Backofen, U. (2011). The Alexander Ecker Collection in Freiburg. Documenta Archaeobiologiae, 8, 275-284.
 
 ## Wiki index
-This wiki should satisfy two objectives at once. On the one hand, the wiki contains further information about the extension itself (mostly network graphs) and some general tips for writing extensions to make FrSexEst understandable and a valuable resource for programmers interested in writing their own extensions.  On the other hand, it explicates the workflow of an FrSexEst investigation for anthropologists interested in carrying out sex estimations accordingly and archiving research data. The information is spread over the following wiki pages:
+This wiki should satisfy two objectives at once. On the one hand, the wiki contains further information about the extension itself (mostly network graphs) and some general tips for writing extensions to make FrSexEst understandable and a valuable resource for programmers interested in writing their own extensions.  On the other hand, it explicates the workflow of a FrSexEst investigation for anthropologists interested in carrying out sex estimations accordingly and archiving research data. The information is spread over the following wiki pages:
 
 * [General structure of FrSexEst](https://github.com/RDFBones/FrSexEst/wiki/General-structure-of-investigation)
 * [Investigation planning](https://github.com/RDFBones/FrSexEst/wiki/Planning)
@@ -63,6 +63,5 @@ This wiki should satisfy two objectives at once. On the one hand, the wiki conta
 * [Drawing a conclusion](https://github.com/RDFBones/FrSexEst/wiki/Drawing-a-conclusion)
 * [General tips for extension writing](https://github.com/RDFBones/FrSexEst/wiki/General-tips-for-extension-writing)
 
-For a first impression, it is recommended to read them in the order ahead. Some of these pages relate to other pages which further explicate some points. The last page addresses programmers exclusively and can be skipped.
-The network graphs in this wiki follow the [key to symbols in network graphs](https://github.com/RDFBones/RDFBones-O/wiki/Network-graph-legend) defined in the RDFBOnes-O wiki.
+For a first impression, it is recommended to read them in the order ahead. The last page addresses programmers exclusively and can be skipped. The network graphs in this wiki follow the [key to symbols in network graphs](https://github.com/RDFBones/RDFBones-O/wiki/Network-graph-legend) defined in the RDFBOnes-O wiki.
 
