@@ -1,11 +1,6 @@
 # Extension “Freiburg Sex Estimation” for RDFBones-O
-
 ## Anthropological background
-This is an extension for the sex estimation of adults utilising cranial and mandibular traits. The Freiburg method of sex estimation (abbr. FrSexEst) is a morphological method based on the scoring system developed by Acsádi & Nemeskéri 1970 and adjusted by Ferembach et al. 1979. The morphological traits evaluated in a sex estimation investigation are regarded as "assays" according to the definition of the OBI-ontology [class (obo:OBI_0000070)]:
-> A planned process with the objective to produce information about the material entity that is the evaluant, by physically examining it or its proxies.
-
-In this case, the evaluant is a specimen under investigation.
-The assays of the FrSexEst-extension with their respective weights in the calculation of the degree of sexualization are as follows:
+This is an extension for the sex estimation of adults utilising cranial and mandibular traits. It is based on the data entry form for the sex estimation of adults used by Biological Anthropology Freiburg. The morphological methods applied in FrSexEst are based on the scoring system developed by Acsádi & Nemeskéri 1970 and adjusted by Ferembach et al. 1979. The evaluated traits and their respective weights (in brackets) in the calculation of the degree of sexualization are as follows:
 
 
 ### Cranium:
@@ -42,11 +37,10 @@ The assays of the FrSexEst-extension with their respective weights in the calcul
 •	Mylohyoid line (1)
 
 
-These traits (regarded as “assays” in the framework of RDF-Bones) and their respective weights are in general according to Ferembach et al. 1979 except for the frontal inclination of the skull and the supraorbital margin which are not part of FrSexEst.
+These ten cranial and four mandibular traits and their respective weights are in general according to Ferembach et al. 1979 except for the frontal inclination of the skull and the supraorbital margin which are not part of FrSexEst.
+The traits of FrSexEst were used in the sex estimation of skulls from the Alexander-Ecker-Collection in Freiburg (for further information on the Alexander-Ecker-Collection cf. Kästner et al. 2011). Thus, the collected data from the Alexander-Ecker-Collection can be digitized and made accessible for future research within the flexible RDFBones ontology by means of this extension.
 
-These ten cranial and four mandibular traits of FrSexEst were used in the sex estimation of skulls from the Alexander-Ecker-Collection in Freiburg (for further information on the Alexander-Ecker-Collection cf. Kästner et al. 2011). Thus, the collected data from the Alexander-Ecker-Collection can be digitized and made accessible for future research within the flexible RDFBones-Ontology by means of this extension. 
-
-The Freiburg method of sex estimation can be applied to estimate the sex of any human skull, of course. By adding the frontal inclination and the supraorbital margin, another extension can easily be created which is then congruent with Ferembach et al. 1979.
+FrSexEst can be applied to estimate the sex of any adult human skull, of course. By adding the frontal inclination and the supraorbital margin, another extension can easily be created which is then fully congruent with Ferembach et al. 1979.
 
 
 ## References:
